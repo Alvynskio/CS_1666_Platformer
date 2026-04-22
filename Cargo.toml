@@ -11,4 +11,4 @@ default-features = false
 features = ["ttf","image","mixer"]
 
 [dev-dependencies]
-rand = "0.8.0"
+rand = "0.8.6"
